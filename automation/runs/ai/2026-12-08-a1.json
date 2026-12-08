@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "task": "ai",
+  "plannedDate": "2026-12-08",
+  "startedAt": "2026-12-08T04:57:19.000Z",
+  "finishedAt": "2026-12-08T04:59:07.000Z",
+  "attempt": 1,
+  "execution": "failed",
+  "research": "partial",
+  "archive": "not_attempted",
+  "stage": "discovery",
+  "completedUnits": 0,
+  "reusedSources": null,
+  "issues": ["history_unavailable", "archive_failed"],
+  "nextAction": "restore_access"
+}
