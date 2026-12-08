@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "task": "career",
+  "plannedDate": "2026-12-08",
+  "startedAt": "2026-12-08T11:56:05.000Z",
+  "finishedAt": "2026-12-08T11:56:45.000Z",
+  "attempt": 1,
+  "execution": "blocked",
+  "research": "partial",
+  "archive": "not_attempted",
+  "stage": "archive",
+  "completedUnits": 0,
+  "reusedSources": null,
+  "issues": [
+    "history_unavailable",
+    "unknown"
+  ],
+  "nextAction": "restore_access"
+}
