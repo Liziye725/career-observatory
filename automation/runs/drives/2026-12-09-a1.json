@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "task": "drives",
+  "plannedDate": "2026-12-09",
+  "startedAt": "2026-12-09T08:01:39.000Z",
+  "finishedAt": "2026-12-09T08:13:05.000Z",
+  "attempt": 1,
+  "execution": "succeeded",
+  "research": "complete",
+  "archive": "verified",
+  "stage": "archive",
+  "completedUnits": 1,
+  "reusedSources": 5,
+  "issues": [],
+  "nextAction": "advance_topic"
+}
