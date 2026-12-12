@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "task": "power",
+  "plannedDate": "2026-12-12",
+  "startedAt": "2026-12-12T11:01:50.788Z",
+  "finishedAt": "2026-12-12T11:05:35.522Z",
+  "attempt": 1,
+  "execution": "failed",
+  "research": "complete",
+  "archive": "failed",
+  "stage": "archive",
+  "completedUnits": 7,
+  "reusedSources": 0,
+  "issues": [
+    "archive_failed",
+    "history_unavailable"
+  ],
+  "nextAction": "retry_archive"
+}
