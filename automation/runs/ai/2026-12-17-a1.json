@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "task": "ai",
+  "plannedDate": "2026-12-17",
+  "startedAt": "2026-12-17T05:03:09.000Z",
+  "finishedAt": "2026-12-17T05:14:09.000Z",
+  "attempt": 1,
+  "execution": "succeeded",
+  "research": "complete",
+  "archive": "verified",
+  "stage": "archive",
+  "completedUnits": 9,
+  "reusedSources": 1,
+  "issues": [
+    "source_unavailable"
+  ],
+  "nextAction": "verify_sources"
+}
