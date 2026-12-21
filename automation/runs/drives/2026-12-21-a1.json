@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "task": "drives",
+  "plannedDate": "2026-12-21",
+  "startedAt": "2026-12-21T08:04:45.000Z",
+  "finishedAt": "2026-12-21T08:15:43.000Z",
+  "attempt": 1,
+  "execution": "failed",
+  "research": "complete",
+  "archive": "failed",
+  "stage": "archive",
+  "completedUnits": 1,
+  "reusedSources": 5,
+  "issues": [
+    "auth_required",
+    "archive_failed"
+  ],
+  "nextAction": "retry_archive"
+}
