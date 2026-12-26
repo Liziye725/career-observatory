@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "task": "power",
+  "plannedDate": "2026-12-26",
+  "startedAt": "2026-12-26T11:01:34.506Z",
+  "finishedAt": "2026-12-26T11:10:00.354Z",
+  "attempt": 1,
+  "execution": "succeeded",
+  "research": "complete",
+  "archive": "verified",
+  "stage": "archive",
+  "completedUnits": 21,
+  "reusedSources": 14,
+  "issues": [],
+  "nextAction": "advance_topic"
+}
