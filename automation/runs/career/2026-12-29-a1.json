@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "task": "career",
+  "plannedDate": "2026-12-29",
+  "startedAt": "2026-12-29T12:00:39.000Z",
+  "finishedAt": "2026-12-29T12:09:44.000Z",
+  "attempt": 1,
+  "execution": "succeeded",
+  "research": "partial",
+  "archive": "verified",
+  "stage": "evidence",
+  "completedUnits": 1,
+  "reusedSources": null,
+  "issues": [
+    "source_unavailable",
+    "insufficient_evidence"
+  ],
+  "nextAction": "verify_sources"
+}
